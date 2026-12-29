@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Office: your AI agents in one place, on one memory</title>
+<meta name="description" content="Claude, ChatGPT (Codex), Gemini and Kimi in one place, connected to one memory. When one runs out of tokens, another picks up the work. Runs on your own computer.">
+<link rel="canonical" href="https://meetaioffice.com/">
+<meta name="theme-color" content="#05070f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Office">
+<meta property="og:url" content="https://meetaioffice.com/">
+<meta property="og:title" content="AI Office: your AI agents in one place, on one memory">
+<meta property="og:description" content="When one agent runs out of tokens, another picks up the work. Runs on your own computer.">
+<meta property="og:image" content="https://meetaioffice.com/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AI Office Home screen with sessions waiting for approval">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preload" href="assets/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"AI Office","url":"https://meetaioffice.com/","applicationCategory":"DeveloperApplication","operatingSystem":"macOS, Windows 10, Windows 11","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"image":"https://meetaioffice.com/assets/icon-512.png"}
+</script>
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#main"><img src="assets/icon.svg" alt="" width="32" height="32">AI Office</a>
+    <nav aria-label="Page">
+      <a href="#how">How it works</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#questions">Questions</a>
+    </nav>
+    <a class="btn" href="#install">Install</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-text">
+      <h1>Too many agents. No&nbsp;shared memory.</h1>
+      <p class="lead">Claude in one window, Codex in another, Gemini in a third. None of them knows what the others did. AI Office connects them to one memory, on your own computer.</p>
+      <p class="cta"><a class="btn" href="#install">Install AI Office</a><a class="btn quiet" href="#video">Watch the video</a></p>
+    </div>
+    <canvas class="graph" role="img" aria-label="Four separate clusters, Claude, Codex, Gemini and Kimi, link up to one shared memory in the middle"></canvas>
+  </div>
+</section>
+
+<section class="problem">
+  <div class="wrap">
+    <h2>Running one agent is easy. Running&nbsp;five is a job.</h2>
+    <div class="grid three">
+      <div class="box">
+        <div class="pic windows" aria-hidden="true"><span>Terminal</span><span>VS Code</span><span>Desktop app</span><span class="hot">Waiting for you, 1 h</span></div>
+        <h3>Sessions scatter</h3><p>An agent asks for permission in a window you’re not looking at.</p>
+      </div>
+      <div class="box">
+        <div class="pic chats" aria-hidden="true"><small>Monday, Claude</small><span>The site runs on Next.js, deploys from main…</span><small>Tuesday, Codex</small><span>The site runs on Next.js, deploys from main…</span></div>
+        <h3>Every agent starts from zero</h3><p>You explain the same project again and again.</p>
+      </div>
+      <div class="box">
+        <div class="pic stop" aria-hidden="true"><b>100%</b><div class="meter"><i></i></div><small>Limit reached. Resets in 4 h 12 min</small></div>
+        <h3>A limit stops the work</h3><p>Tokens run out mid-task, and the context is stuck in that chat.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="fix" id="how">
+  <div class="wrap">
+    <div class="split">
+      <h2 class="big">One place to run them. One&nbsp;memory behind them.</h2>
+      <p class="lead">Claude, ChatGPT (Codex), Gemini and Kimi sessions sit side by side on a single memory layer. Claude Code and Codex search it while they work, so what one learned, the other can find.</p>
+    </div>
+    <div class="stage">
+      <img class="shot" src="assets/home-2200.webp" srcset="assets/home-1100.webp 1100w, assets/home-2200.webp 2200w" sizes="(max-width: 1248px) 96vw, 1200px" width="2200" height="1210" loading="lazy" alt="AI Office Home: two sessions waiting for approval, two working, and a card for each project">
+      <div class="phone"><img src="assets/phone-home-780.webp" srcset="assets/phone-home-390.webp 390w, assets/phone-home-780.webp 780w" sizes="300px" width="780" height="1688" loading="lazy" alt="The same sessions on a phone, with Allow and Deny buttons"></div>
+    </div>
+
+    <div class="grid bento">
+      <div class="box w7 demo">
+        <div>
+          <h3>Out of tokens? Carry on with another agent.</h3>
+          <p>AI Office hands over the task, the latest messages and the commands that ran. It writes the note on your computer, so it works even when the first agent has nothing left.</p>
+          <p class="try">Try it. Pick who continues.</p>
+        </div>
+        <div class="relay" aria-live="polite"></div>
+      </div>
+      <div class="box w5">
+        <h3>Know who’s waiting</h3>
+        <p>The exact command comes to the top. Answer without opening the session.</p>
+        <div class="queue" aria-live="polite"></div>
+      </div>
+
+      <div class="box w5 pocket">
+        <h3>From your phone or tablet</h3>
+        <p>Run your agents as if you were at your desk. It connects over <a href="https://tailscale.com">Tailscale</a>, a private network between your own devices.</p>
+        <div class="phone"><img src="assets/phone-sessions-780.webp" srcset="assets/phone-sessions-390.webp 390w, assets/phone-sessions-780.webp 780w" sizes="280px" width="780" height="1688" loading="lazy" alt="Sessions on a phone, with two approvals on top"></div>
+      </div>
+      <div class="box w7 pic-box">
+        <h3>See your memory as a graph</h3>
+        <p>Areas, systems, decisions and open items, each linked to the conversation it came from.</p>
+        <div class="crop"><img src="assets/memory-1400.webp" srcset="assets/memory-700.webp 700w, assets/memory-1400.webp 1400w" sizes="(max-width: 900px) 94vw, 690px" width="1400" height="752" loading="lazy" alt="Memory Graph: work areas linked to their systems, decisions and open items"></div>
+      </div>
+
+      <div class="box w7 pic-box">
+        <h3>Everything filed by project</h3>
+        <p>Sessions from Terminal, VS Code and the desktop apps show up here too. Search them all.</p>
+        <div class="crop"><img src="assets/workspace-1400.webp" srcset="assets/workspace-700.webp 700w, assets/workspace-1400.webp 1400w" sizes="(max-width: 900px) 94vw, 690px" width="1400" height="980" loading="lazy" alt="Workspace: sessions that need you on top, then every session with its project"></div>
+      </div>
+      <div class="box w5 private" id="privacy">
+        <h3>It all runs on your computer</h3>
+        <p>No AI Office account, no AI Office server.</p>
+        <div class="local">
+          <div class="machine"><b>Your computer</b><ul><li>Sessions</li><li>Memory</li><li>Graph</li><li>API keys, encrypted</li></ul></div>
+          <div class="out"><span>Only what you send an agent</span></div>
+          <div class="cloud">The AI provider you picked</div>
+        </div>
+        <p class="small">Usage statistics are off unless you turn them on.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tour" id="video">
+  <div class="wrap grid bento">
+    <a class="video w7" href="https://youtu.be/nakh961Ysn4">
+      <img src="assets/video-poster.webp" width="1280" height="720" loading="lazy" alt="">
+      <span class="play"><svg width="16" height="18" viewBox="0 0 16 18" aria-hidden="true"><path d="M1 1.5v15L15 9z" fill="currentColor"/></svg>Watch the 45-second video</span>
+    </a>
+    <div class="box w5 also">
+      <h3>Also in the office</h3>
+      <dl>
+        <div><dt>Limits</dt><dd>every account on one screen</dd></div>
+        <div><dt>Plan</dt><dd>to-dos and scheduled sessions</dd></div>
+        <div><dt>Preview</dt><dd>see what was built, beside the chat</dd></div>
+        <div><dt>Grid</dt><dd>four sessions at once</dd></div>
+        <div><dt>Skills</dt><dd>write once, use in every agent</dd></div>
+        <div><dt>Add-ons</dt><dd>your team’s own pages</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="setup" id="install">
+  <div class="wrap">
+    <div class="box">
+      <div class="split">
+        <h2>Install it in one line</h2>
+        <p>Free to install and use. You bring the AI accounts you already have.</p>
+      </div>
+    <div class="install">
+      <div class="tabs" role="tablist" aria-label="Your system">
+        <button role="tab" type="button" data-os="mac" aria-selected="true">Mac</button>
+        <button role="tab" type="button" data-os="brew" aria-selected="false">Homebrew</button>
+        <button role="tab" type="button" data-os="win" aria-selected="false">Windows (beta)</button>
+      </div>
+      <div class="pane" role="tabpanel" aria-label="Mac" data-os="mac"><pre tabindex="0">curl -fsSL https://github.com/ozgunakin/ai-office-releases/releases/latest/download/install.sh | sh</pre><button class="copy" type="button">Copy</button></div>
+      <div class="pane" role="tabpanel" aria-label="Homebrew" data-os="brew" hidden><pre tabindex="0">brew install ozgunakin/ai-office/ai-office &amp;&amp; ai-office start</pre><button class="copy" type="button">Copy</button></div>
+      <div class="pane" role="tabpanel" aria-label="Windows" data-os="win" hidden><pre tabindex="0">irm https://github.com/ozgunakin/ai-office-releases/releases/latest/download/install.ps1 | iex</pre><button class="copy" type="button">Copy</button></div>
+    </div>
+      <ol class="steps">
+        <li><b>Paste</b> the line in Terminal, or PowerShell on Windows.</li>
+        <li><b>Open</b> <code>localhost:4320</code>. Claude Code and Codex accounts on your computer are found for you.</li>
+        <li><b>Start</b> a session. Connect your phone later from Settings.</li>
+      </ol>
+      <p class="install-note"></p>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="questions">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <div class="grid two">
+      <details><summary>What does it cost?</summary><p>AI Office is free to install and use. You pay your AI providers as you do today, through your own subscriptions or API keys.</p></details>
+      <details><summary>Which AI accounts can I use?</summary><p>Claude, with a subscription through Claude Code or an Anthropic API key. ChatGPT, with a subscription through Codex. Gemini, with an API key. Kimi, with an API key or a Kimi Code plan.</p></details>
+      <details><summary>Which agents share the memory?</summary><p>Claude Code and Codex can search it while they work, once you turn on shared memory. Gemini and Kimi sessions get their context through the handover note. You can search and ask across all of it yourself.</p></details>
+      <details><summary>Does anything leave my computer?</summary><p>What you send to an agent goes to its AI provider, as it does today. Building the graph and asking your memory a question also use the AI account you choose, only when you press the button, with secrets masked.</p></details>
+      <details><summary>Which computers does it run on?</summary><p>Macs with Apple silicon or Intel, and Windows 10 and 11 as a beta. On Windows, Claude Code also needs Git for Windows, and a few features, such as finding sessions running in other windows, are not there yet.</p></details>
+      <details><summary>Do I have to stop using Terminal or VS Code?</summary><p>No. Keep working where you like. AI Office reads those sessions and lists them with the rest.</p></details>
+      <details><summary>Does it work while my computer is off?</summary><p>No. Your computer does the work, so it has to be on and awake for sessions, scheduled tasks and your phone.</p></details>
+      <details><summary>How do I update or remove it?</summary><p><code>ai-office update</code> backs up your data and installs the latest version. <code>ai-office uninstall</code> removes the app and leaves your data in <code>~/.ai-office</code>. If you used Homebrew, run <code>brew uninstall ai-office</code> after that.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-links">
+      <a class="brand" href="#main"><img src="assets/icon.svg" alt="" width="32" height="32">AI Office</a>
+      <a href="https://github.com/ozgunakin/ai-office-releases/releases">Releases</a>
+      <a href="https://github.com/ozgunakin/ai-office-releases#readme">Documentation</a>
+      <a href="https://github.com/ozgunakin/ai-office-releases/issues">Report a problem</a>
+      <a href="https://www.youtube.com/@aioffice_noa">YouTube</a>
+    </div>
+    <p>AI Office is an independent product, not affiliated with or endorsed by Anthropic, OpenAI, Google or Moonshot AI. Their names belong to them. Screenshots show sample data.</p>
+    <p>This site sets no cookies and has no trackers. The video loads from YouTube when you press play. © 2026 Özgün Akın</p>
+  </div>
+</footer>
+</body>
+</html>
