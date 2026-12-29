@@ -273,7 +273,7 @@ function drawGraph(cx, w, h, t) {
   });
   cx.globalCompositeOperation = 'source-over';
   labels.push(['Shared memory', w / 2, h / 2 + R * 0.38, on]);
-  cx.font = '500 15px "Hanken Grotesk", sans-serif'; cx.textAlign = 'center'; cx.textBaseline = 'middle';
+  cx.font = '500 15px "Plus Jakarta Sans", sans-serif'; cx.textAlign = 'center'; cx.textBaseline = 'middle';
   for (const [text, x, y, a] of labels) { cx.fillStyle = `rgba(238,242,249,${a})`; cx.fillText(text, x, y); }
 }
 animate(document.querySelector('.graph'), drawGraph);
@@ -285,7 +285,7 @@ const KEEP = [['Sessions', 0.24, 0.3, '238,143,102'], ['Memory', 0.7, 0.27, '118
 animate(document.querySelector('.vault'), (cx, w, h, t) => {
   const tall = w < 760, lw = tall ? Math.min(w - 40, 460) : Math.min(w * 0.5, 580), lh = lw * 0.62;
   const L = (w - lw) / 2, T = tall ? 40 : (h - lh) / 2 - 8, B = T + lh, R = L + lw;
-  const say = (text, x, y, color = '#a3adc2', font = '400 15px') => { cx.font = `${font} "Hanken Grotesk", sans-serif`; cx.fillStyle = color; cx.textAlign = 'center'; cx.textBaseline = 'middle'; cx.fillText(text, x, y); };
+  const say = (text, x, y, color = '#a3adc2', font = '400 15px') => { cx.font = `${font} "Plus Jakarta Sans", sans-serif`; cx.fillStyle = color; cx.textAlign = 'center'; cx.textBaseline = 'middle'; cx.fillText(text, x, y); };
   const dot = (x, y, r, c) => { cx.fillStyle = c; cx.beginPath(); cx.arc(x, y, r, 0, 7); cx.fill(); };
   const glow = (x, y, r, rgb, a) => { const g = cx.createRadialGradient(x, y, 0, x, y, r); g.addColorStop(0, `rgba(${rgb},${a})`); g.addColorStop(1, `rgba(${rgb},0)`); cx.fillStyle = g; cx.fillRect(x - r, y - r, 2 * r, 2 * r); };
   const box = (x, y, bw, bh, r) => { cx.beginPath(); cx.roundRect(x, y, bw, bh, r); };
