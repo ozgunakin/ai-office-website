@@ -19,7 +19,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
-<link rel="preload" href="assets/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"AI Office","url":"https://meetaioffice.com/","applicationCategory":"DeveloperApplication","operatingSystem":"macOS, Windows 10, Windows 11","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"image":"https://meetaioffice.com/assets/icon-512.png"}
@@ -47,7 +47,7 @@
     <div class="hero-text">
       <h1>Too many agents. No&nbsp;shared memory.</h1>
       <p class="lead">Claude in one window, Codex in another, Gemini in a third. None of them knows what the others did. AI Office connects them to one memory, on your own computer.</p>
-      <p class="cta"><a class="btn" href="#install">Install AI Office</a><a class="btn quiet" href="#video">Watch the video</a></p>
+      <p class="cta"><a class="btn" href="#install">Install AI Office</a><a class="btn quiet watch" href="https://youtu.be/oF_aoDWwFN8"><svg width="12" height="14" viewBox="0 0 16 18" aria-hidden="true"><path d="M1 1.5v15L15 9z" fill="currentColor"/></svg>Watch the video, 45 s</a></p>
     </div>
     <canvas class="graph" role="img" aria-label="Four separate clusters, Claude, Codex, Gemini and Kimi, link up to one shared memory in the middle"></canvas>
   </div>
@@ -84,67 +84,68 @@
       <div class="phone"><img src="assets/phone-home-780.webp" srcset="assets/phone-home-390.webp 390w, assets/phone-home-780.webp 780w" sizes="300px" width="780" height="1688" loading="lazy" alt="The same sessions on a phone, with Allow and Deny buttons"></div>
     </div>
 
-    <div class="grid bento">
-      <div class="box w7 demo">
-        <div>
-          <h3>Out of tokens? Carry on with another agent.</h3>
-          <p>AI Office hands over the task, the latest messages and the commands that ran. It writes the note on your computer, so it works even when the first agent has nothing left.</p>
-          <p class="try">Try it. Pick who continues.</p>
-        </div>
-        <div class="relay" aria-live="polite"></div>
-      </div>
-      <div class="box w5">
-        <h3>Know who’s waiting</h3>
-        <p>The exact command comes to the top. Answer without opening the session.</p>
-        <div class="queue" aria-live="polite"></div>
-      </div>
+  </div>
+</section>
 
-      <div class="box w5 pocket">
-        <h3>From your phone or tablet</h3>
-        <p>Run your agents as if you were at your desk. It connects over <a href="https://tailscale.com">Tailscale</a>, a private network between your own devices.</p>
-        <div class="phone"><img src="assets/phone-sessions-780.webp" srcset="assets/phone-sessions-390.webp 390w, assets/phone-sessions-780.webp 780w" sizes="280px" width="780" height="1688" loading="lazy" alt="Sessions on a phone, with two approvals on top"></div>
-      </div>
-      <div class="box w7 pic-box">
-        <h3>See your memory as a graph</h3>
-        <p>Areas, systems, decisions and open items, each linked to the conversation it came from.</p>
-        <div class="crop"><img src="assets/memory-1400.webp" srcset="assets/memory-700.webp 700w, assets/memory-1400.webp 1400w" sizes="(max-width: 900px) 94vw, 690px" width="1400" height="752" loading="lazy" alt="Memory Graph: work areas linked to their systems, decisions and open items"></div>
-      </div>
+<section class="handover">
+  <div class="wrap">
+    <div class="split">
+      <h2 class="big">Out of tokens? Another agent carries on.</h2>
+      <p class="lead">AI Office hands over the task, the latest messages and the commands that ran. The note is written on your computer, so it works even when the first agent has nothing left.</p>
+    </div>
+    <div class="relay" aria-live="polite"></div>
+  </div>
+</section>
 
-      <div class="box w7 pic-box">
-        <h3>Everything filed by project</h3>
-        <p>Sessions from Terminal, VS Code and the desktop apps show up here too. Search them all.</p>
-        <div class="crop"><img src="assets/workspace-1400.webp" srcset="assets/workspace-700.webp 700w, assets/workspace-1400.webp 1400w" sizes="(max-width: 900px) 94vw, 690px" width="1400" height="980" loading="lazy" alt="Workspace: sessions that need you on top, then every session with its project"></div>
-      </div>
-      <div class="box w5 private" id="privacy">
-        <h3>It all runs on your computer</h3>
-        <p>No AI Office account, no AI Office server.</p>
-        <div class="local">
-          <div class="machine"><b>Your computer</b><ul><li>Sessions</li><li>Memory</li><li>Graph</li><li>API keys, encrypted</li></ul></div>
-          <div class="out"><span>Only what you send an agent</span></div>
-          <div class="cloud">The AI provider you picked</div>
-        </div>
-        <p class="small">Usage statistics are off unless you turn them on.</p>
-      </div>
+<section class="anywhere">
+  <div class="wrap">
+    <div class="devices">
+      <div class="laptop"><div class="screen" data-asks></div><div class="base"></div></div>
+      <div class="phone hand"><div class="screen" data-asks></div></div>
+    </div>
+    <div class="say">
+      <h2 class="big">Answer from your desk or your pocket.</h2>
+      <p class="lead">The exact command an agent wants to run comes to the top. Allow it on one device and it clears on the other. Phones and tablets connect over <a href="https://tailscale.com">Tailscale</a>, a private network between your own devices.</p>
+      <p class="try">Try it. Press Allow<span class="both"> on either one</span>.</p>
     </div>
   </div>
 </section>
 
-<section class="tour" id="video">
-  <div class="wrap grid bento">
-    <a class="video w7" href="https://youtu.be/nakh961Ysn4">
-      <img src="assets/video-poster.webp" width="1280" height="720" loading="lazy" alt="">
-      <span class="play"><svg width="16" height="18" viewBox="0 0 16 18" aria-hidden="true"><path d="M1 1.5v15L15 9z" fill="currentColor"/></svg>Watch the 45-second video</span>
-    </a>
-    <div class="box w5 also">
-      <h3>Also in the office</h3>
-      <dl>
-        <div><dt>Limits</dt><dd>every account on one screen</dd></div>
-        <div><dt>Plan</dt><dd>to-dos and scheduled sessions</dd></div>
-        <div><dt>Preview</dt><dd>see what was built, beside the chat</dd></div>
-        <div><dt>Grid</dt><dd>four sessions at once</dd></div>
-        <div><dt>Skills</dt><dd>write once, use in every agent</dd></div>
-        <div><dt>Add-ons</dt><dd>your team’s own pages</dd></div>
-      </dl>
+<section class="graph-band">
+  <div class="wrap">
+    <div class="say">
+      <h2 class="big">Your work, as a graph.</h2>
+      <p class="lead">Areas, systems, decisions and open items from every agent. Each one links back to the conversation it came from.</p>
+    </div>
+    <figure class="mem">
+      <svg role="group" aria-label="A sample memory graph: six areas of work, what belongs to each, and how they connect"></svg>
+      <figcaption><p></p><ul><li><i class="k-system"></i>System</li><li><i class="k-decision"></i>Decision</li><li><i class="k-open"></i>Open</li><li><i class="k-built"></i>Built</li></ul></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="private" id="privacy">
+  <div class="wrap">
+    <h2 class="big">It stays on your computer.</h2>
+    <p class="lead">Your sessions, memory and keys live on your own disk. There is no AI Office account and no AI Office server to send them to.</p>
+    <canvas class="vault" role="img" aria-label="A laptop holding your sessions, memory, graph and API keys. One line leads out, to the AI provider you picked, and carries only what you send an agent. Another leads to your own phone over a private network."></canvas>
+    <p class="small">Usage statistics are off unless you turn them on.</p>
+  </div>
+</section>
+
+<section class="tour">
+  <div class="wrap">
+    <h2 class="big">Take a look around.</h2>
+    <div class="rooms" role="tablist" aria-label="Screens">
+      <button role="tab" type="button" aria-selected="true" aria-controls="room" data-room="workspace" data-say="Every session, filed by project, including the ones from Terminal, VS Code and the desktop apps.">Workspace</button>
+      <button role="tab" type="button" aria-selected="false" aria-controls="room" data-room="preview" data-say="See what the agent built, right beside the chat, on desktop and phone sizes.">Preview</button>
+      <button role="tab" type="button" aria-selected="false" aria-controls="room" data-room="grid" data-say="Follow four sessions at once, each with its own agent.">Grid</button>
+      <button role="tab" type="button" aria-selected="false" aria-controls="room" data-room="plan" data-say="Your to-dos, the work agents left for later, and sessions that start on a schedule.">Plan</button>
+      <button role="tab" type="button" aria-selected="false" aria-controls="room" data-room="skills" data-say="Write an instruction once and use it in every agent.">Skills</button>
+    </div>
+    <div class="room" id="room" role="tabpanel" aria-label="Workspace">
+      <p></p>
+      <img class="shot" src="assets/tour-workspace-2000.webp" srcset="assets/tour-workspace-1000.webp 1000w, assets/tour-workspace-2000.webp 2000w" sizes="(max-width: 1248px) 96vw, 1200px" width="2000" height="1250" loading="lazy" alt="The Workspace screen in AI Office">
     </div>
   </div>
 </section>
@@ -206,5 +207,7 @@
     <p>This site sets no cookies and has no trackers. The video loads from YouTube when you press play. © 2026 Özgün Akın</p>
   </div>
 </footer>
+
+<dialog class="cinema" aria-label="AI Office in 45 seconds"><button type="button">Close</button><div></div></dialog>
 </body>
 </html>
